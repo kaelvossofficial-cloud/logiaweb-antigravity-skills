@@ -1,0 +1,213 @@
+{
+  "source": "https://logiaweb.net/hub/library/skills/",
+  "total_skills": 25,
+  "github_skills": [
+    {
+      "name": "cinetic-studio",
+      "display_name": "Cinetic",
+      "category": "motion-video",
+      "repo": "Leonxlnx/cinetic",
+      "source_subpath": "skills/cinetic-studio",
+      "install": "npx skills add Leonxlnx/cinetic --skill cinetic-studio -a antigravity"
+    },
+    {
+      "name": "icon-design",
+      "display_name": "Icon Design",
+      "category": "visual-assets",
+      "repo": "Jaksenc/icon-design",
+      "source_subpath": "skills/icon-design",
+      "install": "npx skills add Jaksenc/icon-design -a antigravity"
+    },
+    {
+      "name": "oil-ui",
+      "display_name": "Oil UI",
+      "category": "design-systems",
+      "repo": "oil-oil/oil-ui",
+      "source_subpath": ".",
+      "include": ["SKILL.md", "references", "scripts"],
+      "install": "npx skills add oil-oil/oil-ui --skill oil-ui -a antigravity"
+    },
+    {
+      "name": "limora-unslop",
+      "display_name": "Limora Unslop",
+      "category": "design-systems",
+      "repo": "Logiaweb/limora-unslop",
+      "source_subpath": ".",
+      "install": "git clone https://github.com/Logiaweb/limora-unslop .agents/skills/limora-unslop"
+    },
+    {
+      "name": "unslop",
+      "display_name": "unslop",
+      "category": "design-systems",
+      "repo": "heydamir/unslop",
+      "source_subpath": "skills/unslop",
+      "install": "npx skills add heydamir/unslop --skill unslop -a antigravity"
+    },
+    {
+      "name": "motion-design",
+      "display_name": "Motion Design Skill",
+      "category": "motion-video",
+      "repo": "LottieFiles/motion-design-skill",
+      "source_subpath": "skills/motion-design",
+      "install": "npx skills add LottieFiles/motion-design-skill -a antigravity"
+    },
+    {
+      "name": "kubai-icons",
+      "display_name": "Kubai Icons",
+      "category": "visual-assets",
+      "repo": "kubai087/kubai-icons",
+      "source_subpath": ".",
+      "include": ["SKILL.md", "PROMPT.md", "docs", "styles"],
+      "install": "git clone https://github.com/kubai087/kubai-icons .agents/skills/kubai-icons"
+    },
+    {
+      "name": "design-to-code",
+      "display_name": "design-to-code",
+      "category": "design-to-code",
+      "repo": "Atharvsinh-codez/skills",
+      "source_subpath": "design-to-code",
+      "install": "npx skills add Atharvsinh-codez/skills -a antigravity"
+    },
+    {
+      "name": "stageshow",
+      "display_name": "Stageshow",
+      "category": "visual-assets",
+      "repo": "benjitaylor/skills",
+      "source_subpath": "stageshow",
+      "include": ["SKILL.md", "references", "teaching", "scripts"],
+      "install": "npx skills add benjitaylor/skills --skill stageshow -a antigravity"
+    },
+    {
+      "name": "awwwards",
+      "display_name": "Awwwards",
+      "category": "design-systems",
+      "repo": "juliobsz/skills",
+      "source_subpath": "awwwards",
+      "install": "npx skills add juliobsz/skills -a antigravity"
+    },
+    {
+      "name": "design-taste-frontend",
+      "display_name": "Taste",
+      "category": "design-systems",
+      "repo": "Leonxlnx/taste-skill",
+      "source_subpath": "skills/taste-skill",
+      "include": ["SKILL.md", "references", "subskills"],
+      "install": "npx skills add Leonxlnx/taste-skill -a antigravity"
+    },
+    {
+      "name": "impeccable",
+      "display_name": "Impeccable",
+      "category": "design-systems",
+      "repo": "pbakaus/impeccable",
+      "source_subpath": ".agents/skills/impeccable",
+      "install": "npx impeccable install"
+    },
+    {
+      "name": "apple-design",
+      "display_name": "Apple Design",
+      "category": "motion-video",
+      "repo": "emilkowalski/skills",
+      "source_subpath": "skills/apple-design",
+      "install": "npx skills add emilkowalski/skills --skill apple-design -a antigravity"
+    },
+    {
+      "name": "hairline-create",
+      "display_name": "Hairline Create",
+      "category": "visual-assets",
+      "repo": "lucasmarkes/hairline",
+      "source_subpath": "skills/hairline-create",
+      "install": "npx skills add lucasmarkes/hairline --skill hairline-create -a antigravity"
+    },
+    {
+      "name": "gsap-skills",
+      "display_name": "GSAP (8 skills)",
+      "category": "motion-video",
+      "repo": "greensock/gsap-skills",
+      "source_subpath": "skills",
+      "multi_skill": true,
+      "install": "npx skills add greensock/gsap-skills -a antigravity"
+    },
+    {
+      "name": "remotion-best-practices",
+      "display_name": "Remotion",
+      "category": "motion-video",
+      "repo": "remotion-dev/skills",
+      "source_subpath": "skills/remotion-best-practices",
+      "install": "npx skills add remotion-dev/skills -a antigravity"
+    },
+    {
+      "name": "make-interfaces-feel-better",
+      "display_name": "Make Interfaces Feel Better",
+      "category": "design-systems",
+      "repo": "jakubkrehel/make-interfaces-feel-better",
+      "source_subpath": "skills/make-interfaces-feel-better",
+      "install": "npx skills add jakubkrehel/make-interfaces-feel-better -a antigravity"
+    },
+    {
+      "name": "web-design-guidelines",
+      "display_name": "Web Design Guidelines",
+      "category": "qa-audit",
+      "repo": "vercel-labs/agent-skills",
+      "source_subpath": "skills/web-design-guidelines",
+      "install": "npx skills add vercel-labs/agent-skills --skill web-design-guidelines -a antigravity"
+    },
+    {
+      "name": "frontend-design",
+      "display_name": "Frontend Design",
+      "category": "design-systems",
+      "repo": "anthropics/skills",
+      "source_subpath": "skills/frontend-design",
+      "install": "npx skills add anthropics/skills --skill frontend-design -a antigravity"
+    },
+    {
+      "name": "llm-council",
+      "display_name": "Run the Council",
+      "category": "qa-audit",
+      "repo": "aiwithremy/claude-skills-llm-council",
+      "source_subpath": ".",
+      "install": "npx skills add aiwithremy/claude-skills-llm-council -a antigravity"
+    },
+    {
+      "name": "figma-design-to-code",
+      "display_name": "Figma Design to Code",
+      "category": "design-to-code",
+      "repo": "figma/mcp-server-guide",
+      "source_subpath": "skills/figma-design-to-code",
+      "install": "npx skills add figma/mcp-server-guide --skill figma-design-to-code -a antigravity"
+    },
+    {
+      "name": "shadcn",
+      "display_name": "shadcn",
+      "category": "design-systems",
+      "repo": "shadcn-ui/ui",
+      "source_subpath": "skills/shadcn",
+      "sparse": true,
+      "install": "npx skills add shadcn/ui -a antigravity"
+    },
+    {
+      "name": "playwright-cli",
+      "display_name": "Playwright CLI",
+      "category": "qa-audit",
+      "repo": "microsoft/playwright-cli",
+      "source_subpath": "skills/playwright-cli",
+      "install": "npm install -g @playwright/cli@latest && playwright-cli install --skills"
+    },
+    {
+      "name": "break-ui",
+      "display_name": "Break UI",
+      "category": "qa-audit",
+      "repo": "emilkowalski/skills",
+      "source_subpath": "skills/break-ui",
+      "install": "npx skills add emilkowalski/skills --skill break-ui -a antigravity"
+    }
+  ],
+  "external_non_github_skills": [
+    {
+      "name": "scroll-animation-hero-clip",
+      "display_name": "Scroll animation hero clip",
+      "platform": "Limora AI",
+      "url": "https://limora.ai/app/community?skill=v17dwtjxj29jkq2pdq1fpp05698jmzf5",
+      "note": "Hosted on Limora AI (not GitHub). Open the link and press 'Run with Vinci'."
+    }
+  ]
+}
